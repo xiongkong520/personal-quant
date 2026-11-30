@@ -1,95 +1,95 @@
 {
   "schema": 1,
-  "asof": "2026-11-28T03:08:12+08:00",
-  "trade_date": "2026-11-27",
+  "asof": "2026-12-01T06:50:28+08:00",
+  "trade_date": "2026-11-30",
   "status": "ok",
   "errors": [],
   "indices": [
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3606.49,
-      "pct_chg": 3.73,
+      "price": 3674.49,
+      "pct_chg": 1.89,
       "direction": "up",
       "prob": {
-        "up": 0.4634,
-        "flat": 0.3182,
-        "down": 0.2185
+        "up": 0.4483,
+        "flat": 0.3214,
+        "down": 0.2304
       },
-      "confidence": 0.4634,
+      "confidence": 0.4483,
       "ma_state": "震荡"
     },
     {
       "code": "sz399001",
       "name": "深证成指",
-      "price": 10814.02,
-      "pct_chg": 7.24,
+      "price": 11153.74,
+      "pct_chg": 3.14,
       "direction": "up",
       "prob": {
-        "up": 0.4634,
-        "flat": 0.3182,
-        "down": 0.2185
+        "up": 0.4483,
+        "flat": 0.3214,
+        "down": 0.2304
       },
-      "confidence": 0.4634,
+      "confidence": 0.4483,
       "ma_state": "震荡"
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2443.96,
-      "pct_chg": 11.61,
+      "price": 2542.18,
+      "pct_chg": 4.02,
       "direction": "up",
       "prob": {
-        "up": 0.4634,
-        "flat": 0.3182,
-        "down": 0.2185
+        "up": 0.4483,
+        "flat": 0.3214,
+        "down": 0.2304
       },
-      "confidence": 0.4634,
+      "confidence": 0.4483,
       "ma_state": "震荡"
     },
     {
       "code": "sh000300",
       "name": "沪深300",
-      "price": 4063.06,
-      "pct_chg": 4.17,
+      "price": 4114.32,
+      "pct_chg": 1.26,
       "direction": "up",
       "prob": {
-        "up": 0.4634,
-        "flat": 0.3182,
-        "down": 0.2185
+        "up": 0.4483,
+        "flat": 0.3214,
+        "down": 0.2304
       },
-      "confidence": 0.4634,
+      "confidence": 0.4483,
       "ma_state": "震荡"
     }
   ],
   "activity": {
-    "up": 5025,
-    "down": 181,
-    "flat": 13,
-    "suspended": 5,
-    "limit_up": 435,
-    "limit_down": 1,
-    "active_pct": 96.19,
-    "asof": "2026-11-27 15:00:00"
+    "up": 4604,
+    "down": 522,
+    "flat": 95,
+    "suspended": 3,
+    "limit_up": 230,
+    "limit_down": 0,
+    "active_pct": 88.13,
+    "asof": "2026-11-30 15:00:00"
   },
   "sentiment": {
-    "score": 98.0,
+    "score": 94.4,
     "state": "hot",
     "label": "过热",
-    "breadth": 0.9652,
-    "limit_ratio": 0.9977,
-    "active_pct": 96.19,
-    "breadth_score": 96.5,
-    "heat_score": 99.8,
+    "breadth": 0.8982,
+    "limit_ratio": 1.0,
+    "active_pct": 88.13,
+    "breadth_score": 89.8,
+    "heat_score": 100.0,
     "divergent": false
   },
   "market_direction": {
     "direction": "up",
     "prob": {
-      "up": 0.4634,
-      "flat": 0.3182,
-      "down": 0.2185
+      "up": 0.4483,
+      "flat": 0.3214,
+      "down": 0.2304
     },
-    "confidence": 0.4634
+    "confidence": 0.4483
   }
 }
