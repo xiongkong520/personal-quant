@@ -1,30 +1,30 @@
 {
   "walk_forward": {
-    "accuracy": 0.402273,
-    "n": 880,
-    "logloss": 1.165959,
-    "brier": 0.705469,
+    "accuracy": 0.429924,
+    "n": 5280,
+    "logloss": 1.041246,
+    "brier": 0.638612,
     "per_class": {
       "up": {
-        "precision": 0.408019,
-        "recall": 0.479224,
-        "f1": 0.440764,
-        "support": 361,
-        "predicted": 424
+        "precision": 0.4213,
+        "recall": 0.525203,
+        "f1": 0.467548,
+        "support": 2222,
+        "predicted": 2770
       },
       "flat": {
-        "precision": 0.151515,
-        "recall": 0.032468,
-        "f1": 0.053476,
-        "support": 154,
-        "predicted": 33
+        "precision": 0.105263,
+        "recall": 0.005249,
+        "f1": 0.01,
+        "support": 762,
+        "predicted": 38
       },
       "down": {
-        "precision": 0.416076,
-        "recall": 0.482192,
-        "f1": 0.446701,
-        "support": 365,
-        "predicted": 423
+        "precision": 0.444579,
+        "recall": 0.478659,
+        "f1": 0.46099,
+        "support": 2296,
+        "predicted": 2472
       }
     },
     "confusion": {
@@ -35,83 +35,83 @@
       ],
       "matrix": [
         [
-          173,
-          14,
-          174
+          1167,
+          13,
+          1042
         ],
         [
-          76,
-          5,
-          73
+          427,
+          4,
+          331
         ],
         [
-          175,
-          14,
-          176
+          1176,
+          21,
+          1099
         ]
       ]
     },
     "calibration": [
       {
         "bucket": "le_0.40",
-        "n": 40,
-        "hit_rate": 0.35,
-        "avg_confidence": 0.377884
+        "n": 169,
+        "hit_rate": 0.372781,
+        "avg_confidence": 0.381009
       },
       {
         "bucket": "0.40-0.50",
-        "n": 240,
-        "hit_rate": 0.379167,
-        "avg_confidence": 0.458783
+        "n": 2099,
+        "hit_rate": 0.421629,
+        "avg_confidence": 0.461625
       },
       {
         "bucket": "0.50-0.60",
-        "n": 261,
-        "hit_rate": 0.402299,
-        "avg_confidence": 0.549761
+        "n": 2071,
+        "hit_rate": 0.435056,
+        "avg_confidence": 0.544664
       },
       {
         "bucket": "gt_0.60",
-        "n": 339,
-        "hit_rate": 0.424779,
-        "avg_confidence": 0.692371
+        "n": 941,
+        "hit_rate": 0.447396,
+        "avg_confidence": 0.655504
       }
     ],
-    "win_rate": 0.412043,
-    "win_rate_n": 847,
+    "win_rate": 0.432278,
+    "win_rate_n": 5242,
     "wilson95": [
-      0.379365,
-      0.445515
+      0.418922,
+      0.445733
     ],
     "win_rate_by_direction": {
       "long": {
-        "n": 424,
-        "win": 173,
-        "win_rate": 0.408019,
+        "n": 2770,
+        "win": 1167,
+        "win_rate": 0.4213,
         "wilson95": [
-          0.362268,
-          0.455421
+          0.403033,
+          0.439784
         ],
-        "avg_net_return": -0.001378
+        "avg_net_return": -0.001284
       },
       "short": {
-        "n": 423,
-        "win": 176,
-        "win_rate": 0.416076,
+        "n": 2472,
+        "win": 1099,
+        "win_rate": 0.444579,
         "wilson95": [
-          0.370064,
-          0.463598
+          0.425091,
+          0.464239
         ],
-        "avg_net_return": -0.00278
+        "avg_net_return": -0.002502
       }
     },
-    "avg_net_return": -0.002078,
-    "payoff_ratio": 0.864741,
+    "avg_net_return": -0.001858,
+    "payoff_ratio": 0.921626,
     "cost": 0.002,
     "pred_dist": {
-      "up": 424,
-      "flat": 33,
-      "down": 423
+      "up": 2770,
+      "flat": 38,
+      "down": 2472
     }
   },
   "folds": [
@@ -125,12 +125,12 @@
         "2025-01-14",
         "2025-02-18"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.45,
-      "win_rate": 0.45,
-      "win_rate_n": 40,
-      "logloss": 1.112768
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.416667,
+      "win_rate": 0.416667,
+      "win_rate_n": 240,
+      "logloss": 1.036328
     },
     {
       "fold": 1,
@@ -142,12 +142,12 @@
         "2025-02-19",
         "2025-03-18"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.55,
-      "win_rate": 0.55,
-      "win_rate_n": 40,
-      "logloss": 0.909941
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.416667,
+      "win_rate": 0.416667,
+      "win_rate_n": 240,
+      "logloss": 1.007182
     },
     {
       "fold": 2,
@@ -159,12 +159,12 @@
         "2025-03-19",
         "2025-04-16"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.6,
-      "win_rate": 0.6,
-      "win_rate_n": 40,
-      "logloss": 0.98462
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.375,
+      "win_rate": 0.375,
+      "win_rate_n": 240,
+      "logloss": 1.003258
     },
     {
       "fold": 3,
@@ -176,12 +176,12 @@
         "2025-04-17",
         "2025-05-19"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.475,
-      "win_rate": 0.515152,
-      "win_rate_n": 33,
-      "logloss": 1.198001
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.420833,
+      "win_rate": 0.420833,
+      "win_rate_n": 240,
+      "logloss": 1.021283
     },
     {
       "fold": 4,
@@ -193,12 +193,12 @@
         "2025-05-20",
         "2025-06-17"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.4,
-      "win_rate": 0.4,
-      "win_rate_n": 40,
-      "logloss": 1.272521
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.429167,
+      "win_rate": 0.429167,
+      "win_rate_n": 240,
+      "logloss": 1.134939
     },
     {
       "fold": 5,
@@ -210,12 +210,12 @@
         "2025-06-18",
         "2025-07-15"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.2,
-      "win_rate": 0.205128,
-      "win_rate_n": 39,
-      "logloss": 1.24169
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.458333,
+      "win_rate": 0.457983,
+      "win_rate_n": 238,
+      "logloss": 1.035152
     },
     {
       "fold": 6,
@@ -227,12 +227,12 @@
         "2025-07-16",
         "2025-08-12"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.325,
-      "win_rate": 0.325,
-      "win_rate_n": 40,
-      "logloss": 1.148447
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.420833,
+      "win_rate": 0.420833,
+      "win_rate_n": 240,
+      "logloss": 1.066392
     },
     {
       "fold": 7,
@@ -244,12 +244,12 @@
         "2025-08-13",
         "2025-09-09"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.4,
-      "win_rate": 0.4,
-      "win_rate_n": 40,
-      "logloss": 1.369271
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.479167,
+      "win_rate": 0.479167,
+      "win_rate_n": 240,
+      "logloss": 1.018437
     },
     {
       "fold": 8,
@@ -261,12 +261,12 @@
         "2025-09-10",
         "2025-10-15"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.3,
-      "win_rate": 0.315789,
-      "win_rate_n": 38,
-      "logloss": 1.219438
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.425,
+      "win_rate": 0.428571,
+      "win_rate_n": 238,
+      "logloss": 1.060368
     },
     {
       "fold": 9,
@@ -278,12 +278,12 @@
         "2025-10-16",
         "2025-11-12"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.475,
-      "win_rate": 0.513514,
-      "win_rate_n": 37,
-      "logloss": 1.134357
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.454167,
+      "win_rate": 0.454167,
+      "win_rate_n": 240,
+      "logloss": 1.097261
     },
     {
       "fold": 10,
@@ -295,12 +295,12 @@
         "2025-11-13",
         "2025-12-10"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.375,
-      "win_rate": 0.378378,
-      "win_rate_n": 37,
-      "logloss": 1.008247
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.354167,
+      "win_rate": 0.35865,
+      "win_rate_n": 237,
+      "logloss": 1.073521
     },
     {
       "fold": 11,
@@ -312,12 +312,12 @@
         "2025-12-11",
         "2026-01-09"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.3,
-      "win_rate": 0.3,
-      "win_rate_n": 40,
-      "logloss": 1.517239
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.420833,
+      "win_rate": 0.422594,
+      "win_rate_n": 239,
+      "logloss": 1.083603
     },
     {
       "fold": 12,
@@ -329,12 +329,12 @@
         "2026-01-12",
         "2026-02-06"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.3,
-      "win_rate": 0.307692,
-      "win_rate_n": 39,
-      "logloss": 1.26438
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.408333,
+      "win_rate": 0.415254,
+      "win_rate_n": 236,
+      "logloss": 1.054679
     },
     {
       "fold": 13,
@@ -346,12 +346,12 @@
         "2026-02-09",
         "2026-03-16"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.45,
-      "win_rate": 0.457143,
-      "win_rate_n": 35,
-      "logloss": 0.972493
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.429167,
+      "win_rate": 0.432203,
+      "win_rate_n": 236,
+      "logloss": 1.048994
     },
     {
       "fold": 14,
@@ -363,12 +363,12 @@
         "2026-03-17",
         "2026-04-14"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.275,
-      "win_rate": 0.289474,
-      "win_rate_n": 38,
-      "logloss": 1.310045
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.420833,
+      "win_rate": 0.429185,
+      "win_rate_n": 233,
+      "logloss": 1.025111
     },
     {
       "fold": 15,
@@ -380,12 +380,12 @@
         "2026-04-15",
         "2026-05-15"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.4,
-      "win_rate": 0.410256,
-      "win_rate_n": 39,
-      "logloss": 1.297624
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.445833,
+      "win_rate": 0.447257,
+      "win_rate_n": 237,
+      "logloss": 1.047608
     },
     {
       "fold": 16,
@@ -397,12 +397,12 @@
         "2026-05-18",
         "2026-06-12"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.375,
-      "win_rate": 0.384615,
-      "win_rate_n": 39,
-      "logloss": 1.128164
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.4125,
+      "win_rate": 0.419492,
+      "win_rate_n": 236,
+      "logloss": 1.076319
     },
     {
       "fold": 17,
@@ -414,12 +414,12 @@
         "2026-06-15",
         "2026-07-13"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.525,
-      "win_rate": 0.6,
-      "win_rate_n": 35,
-      "logloss": 0.973748
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.545833,
+      "win_rate": 0.545833,
+      "win_rate_n": 240,
+      "logloss": 0.912311
     },
     {
       "fold": 18,
@@ -431,12 +431,12 @@
         "2026-07-14",
         "2026-08-10"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.45,
-      "win_rate": 0.45,
-      "win_rate_n": 40,
-      "logloss": 1.197441
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.429167,
+      "win_rate": 0.430962,
+      "win_rate_n": 239,
+      "logloss": 1.0307
     },
     {
       "fold": 19,
@@ -448,12 +448,12 @@
         "2026-08-11",
         "2026-09-07"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.4,
-      "win_rate": 0.4,
-      "win_rate_n": 40,
-      "logloss": 1.11487
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.4875,
+      "win_rate": 0.491597,
+      "win_rate_n": 238,
+      "logloss": 1.010013
     },
     {
       "fold": 20,
@@ -465,12 +465,12 @@
         "2026-09-08",
         "2026-10-13"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.425,
-      "win_rate": 0.447368,
-      "win_rate_n": 38,
-      "logloss": 1.169235
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.383333,
+      "win_rate": 0.389831,
+      "win_rate_n": 236,
+      "logloss": 1.074895
     },
     {
       "fold": 21,
@@ -482,171 +482,171 @@
         "2026-10-14",
         "2026-11-10"
       ],
-      "n_train": 500,
-      "n_valid": 40,
-      "accuracy": 0.4,
-      "win_rate": 0.4,
-      "win_rate_n": 40,
-      "logloss": 1.106553
+      "n_train": 3000,
+      "n_valid": 240,
+      "accuracy": 0.425,
+      "win_rate": 0.426778,
+      "win_rate_n": 239,
+      "logloss": 0.989063
     }
   ],
   "feature_importance": [
     {
-      "name": "gap",
-      "gain": 938.9421,
-      "gain_share": 0.065709,
-      "split": 324,
-      "group": "K线形态"
-    },
-    {
-      "name": "amplitude",
-      "gain": 907.9655,
-      "gain_share": 0.063541,
-      "split": 285,
-      "group": "K线形态"
-    },
-    {
       "name": "bench_ret_5d_lag1",
-      "gain": 871.4655,
-      "gain_share": 0.060987,
-      "split": 314,
+      "gain": 2909.9814,
+      "gain_share": 0.113893,
+      "split": 540,
       "group": "市场基准"
     },
     {
-      "name": "volatility_5",
-      "gain": 864.8202,
-      "gain_share": 0.060522,
-      "split": 295,
+      "name": "volatility_20",
+      "gain": 1801.8138,
+      "gain_share": 0.070521,
+      "split": 274,
       "group": "波动率"
     },
     {
-      "name": "upper_shadow",
-      "gain": 788.353,
-      "gain_share": 0.05517,
+      "name": "gap",
+      "gain": 1471.1531,
+      "gain_share": 0.057579,
+      "split": 299,
+      "group": "K线形态"
+    },
+    {
+      "name": "ma_bias_60",
+      "gain": 1450.2857,
+      "gain_share": 0.056763,
+      "split": 298,
+      "group": "均线乖离"
+    },
+    {
+      "name": "turnover_rate",
+      "gain": 1444.8284,
+      "gain_share": 0.056549,
       "split": 284,
+      "group": "量能"
+    },
+    {
+      "name": "lower_shadow",
+      "gain": 1426.0046,
+      "gain_share": 0.055812,
+      "split": 275,
+      "group": "K线形态"
+    },
+    {
+      "name": "excess_ret_20d",
+      "gain": 1320.1427,
+      "gain_share": 0.051669,
+      "split": 270,
+      "group": "超额收益"
+    },
+    {
+      "name": "amplitude",
+      "gain": 1297.029,
+      "gain_share": 0.050764,
+      "split": 236,
+      "group": "K线形态"
+    },
+    {
+      "name": "volatility_5",
+      "gain": 1236.0966,
+      "gain_share": 0.048379,
+      "split": 269,
+      "group": "波动率"
+    },
+    {
+      "name": "amount_share",
+      "gain": 1219.027,
+      "gain_share": 0.047711,
+      "split": 232,
+      "group": "量能"
+    },
+    {
+      "name": "upper_shadow",
+      "gain": 1162.3272,
+      "gain_share": 0.045492,
+      "split": 237,
       "group": "K线形态"
     },
     {
       "name": "ret_5d",
-      "gain": 784.7359,
-      "gain_share": 0.054917,
-      "split": 263,
+      "gain": 1115.9446,
+      "gain_share": 0.043677,
+      "split": 226,
       "group": "个股动量"
     },
     {
-      "name": "amount_share",
-      "gain": 772.0441,
-      "gain_share": 0.054029,
-      "split": 275,
+      "name": "amount_share_ma5",
+      "gain": 1040.5937,
+      "gain_share": 0.040728,
+      "split": 209,
       "group": "量能"
     },
     {
-      "name": "volatility_20",
-      "gain": 760.9233,
-      "gain_share": 0.053251,
-      "split": 260,
-      "group": "波动率"
+      "name": "excess_ret_10d",
+      "gain": 1038.207,
+      "gain_share": 0.040634,
+      "split": 216,
+      "group": "超额收益"
     },
     {
-      "name": "excess_ret_20d",
-      "gain": 742.3376,
-      "gain_share": 0.05195,
-      "split": 293,
+      "name": "ma_bias_20",
+      "gain": 1013.4997,
+      "gain_share": 0.039667,
+      "split": 208,
+      "group": "均线乖离"
+    },
+    {
+      "name": "body_ratio",
+      "gain": 948.7819,
+      "gain_share": 0.037134,
+      "split": 204,
+      "group": "K线形态"
+    },
+    {
+      "name": "ret_1d",
+      "gain": 944.5093,
+      "gain_share": 0.036967,
+      "split": 187,
+      "group": "个股动量"
+    },
+    {
+      "name": "excess_ret_5d",
+      "gain": 894.8842,
+      "gain_share": 0.035025,
+      "split": 192,
       "group": "超额收益"
     },
     {
       "name": "ma_bias_5",
-      "gain": 724.1888,
-      "gain_share": 0.05068,
-      "split": 263,
+      "gain": 891.6557,
+      "gain_share": 0.034898,
+      "split": 186,
       "group": "均线乖离"
-    },
-    {
-      "name": "amount_share_ma5",
-      "gain": 720.5603,
-      "gain_share": 0.050426,
-      "split": 238,
-      "group": "量能"
-    },
-    {
-      "name": "ma_bias_20",
-      "gain": 691.3025,
-      "gain_share": 0.048379,
-      "split": 265,
-      "group": "均线乖离"
-    },
-    {
-      "name": "excess_ret_10d",
-      "gain": 677.1153,
-      "gain_share": 0.047386,
-      "split": 254,
-      "group": "超额收益"
-    },
-    {
-      "name": "lower_shadow",
-      "gain": 660.5572,
-      "gain_share": 0.046227,
-      "split": 241,
-      "group": "K线形态"
-    },
-    {
-      "name": "excess_ret_5d",
-      "gain": 650.4981,
-      "gain_share": 0.045523,
-      "split": 232,
-      "group": "超额收益"
     },
     {
       "name": "ret_20d",
-      "gain": 649.4308,
-      "gain_share": 0.045448,
-      "split": 219,
-      "group": "个股动量"
-    },
-    {
-      "name": "ma_bias_60",
-      "gain": 632.0773,
-      "gain_share": 0.044234,
-      "split": 224,
-      "group": "均线乖离"
-    },
-    {
-      "name": "ret_1d",
-      "gain": 611.0288,
-      "gain_share": 0.042761,
-      "split": 199,
-      "group": "个股动量"
-    },
-    {
-      "name": "turnover_rate",
-      "gain": 466.0022,
-      "gain_share": 0.032612,
+      "gain": 886.7761,
+      "gain_share": 0.034707,
       "split": 183,
-      "group": "量能"
+      "group": "个股动量"
     },
     {
-      "name": "body_ratio",
-      "gain": 375.0956,
-      "gain_share": 0.02625,
-      "split": 129,
-      "group": "K线形态"
+      "name": "pool_limit_up_count_lag1",
+      "gain": 34.539,
+      "gain_share": 0.001352,
+      "split": 14,
+      "group": "股票池代理情绪"
+    },
+    {
+      "name": "pool_max_boards_lag1",
+      "gain": 1.9751,
+      "gain_share": 7.7e-05,
+      "split": 1,
+      "group": "股票池代理情绪"
     },
     {
       "name": "limit_down_count_lag1",
-      "gain": 0.0,
-      "gain_share": 0.0,
-      "split": 0,
-      "group": "涨跌停情绪"
-    },
-    {
-      "name": "broken_rate_lag1",
-      "gain": 0.0,
-      "gain_share": 0.0,
-      "split": 0,
-      "group": "涨跌停情绪"
-    },
-    {
-      "name": "max_consecutive_boards_lag1",
       "gain": 0.0,
       "gain_share": 0.0,
       "split": 0,
@@ -667,21 +667,21 @@
       "group": "涨跌停情绪"
     },
     {
-      "name": "broken_rate_ma5_lag1",
+      "name": "max_consecutive_boards_lag1",
       "gain": 0.0,
       "gain_share": 0.0,
       "split": 0,
       "group": "涨跌停情绪"
     },
     {
-      "name": "pool_limit_up_count_lag1",
+      "name": "broken_rate_lag1",
       "gain": 0.0,
       "gain_share": 0.0,
       "split": 0,
-      "group": "股票池代理情绪"
+      "group": "涨跌停情绪"
     },
     {
-      "name": "sentiment_missing",
+      "name": "broken_rate_ma5_lag1",
       "gain": 0.0,
       "gain_share": 0.0,
       "split": 0,
@@ -695,11 +695,11 @@
       "group": "股票池代理情绪"
     },
     {
-      "name": "pool_max_boards_lag1",
+      "name": "sentiment_missing",
       "gain": 0.0,
       "gain_share": 0.0,
       "split": 0,
-      "group": "股票池代理情绪"
+      "group": "涨跌停情绪"
     }
   ],
   "cost": 0.002
