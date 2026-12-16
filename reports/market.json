@@ -1,95 +1,95 @@
 {
   "schema": 1,
-  "asof": "2026-12-15T14:56:13+08:00",
-  "trade_date": "2026-12-15",
+  "asof": "2026-12-16T12:30:18+08:00",
+  "trade_date": "2026-12-16",
   "status": "ok",
   "errors": [],
   "indices": [
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3627.44,
-      "pct_chg": -0.14,
+      "price": 3632.17,
+      "pct_chg": 0.13,
       "direction": "up",
       "prob": {
-        "up": 0.3499,
-        "flat": 0.3331,
-        "down": 0.3171
+        "up": 0.3621,
+        "flat": 0.3325,
+        "down": 0.3054
       },
-      "confidence": 0.3499,
+      "confidence": 0.3621,
       "ma_state": "震荡"
     },
     {
       "code": "sz399001",
       "name": "深证成指",
-      "price": 10772.28,
-      "pct_chg": 0.22,
+      "price": 10856.52,
+      "pct_chg": 0.79,
       "direction": "up",
       "prob": {
-        "up": 0.6208,
-        "flat": 0.2656,
-        "down": 0.1136
+        "up": 0.3621,
+        "flat": 0.3325,
+        "down": 0.3054
       },
-      "confidence": 0.6208,
-      "ma_state": "多头排列"
+      "confidence": 0.3621,
+      "ma_state": "震荡"
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2328.68,
-      "pct_chg": 0.26,
+      "price": 2371.7,
+      "pct_chg": 1.83,
       "direction": "down",
       "prob": {
-        "up": 0.0972,
-        "flat": 0.2516,
-        "down": 0.6511
+        "up": 0.1028,
+        "flat": 0.2566,
+        "down": 0.6406
       },
-      "confidence": 0.6511,
+      "confidence": 0.6406,
       "ma_state": "空头排列"
     },
     {
       "code": "sh000300",
       "name": "沪深300",
-      "price": 3991.66,
-      "pct_chg": -0.17,
-      "direction": "up",
+      "price": 4003.67,
+      "pct_chg": 0.31,
+      "direction": "down",
       "prob": {
-        "up": 0.3499,
-        "flat": 0.3331,
-        "down": 0.3171
+        "up": 0.1028,
+        "flat": 0.2566,
+        "down": 0.6406
       },
-      "confidence": 0.3499,
-      "ma_state": "震荡"
+      "confidence": 0.6406,
+      "ma_state": "空头排列"
     }
   ],
   "activity": {
-    "up": 2031,
-    "down": 3043,
-    "flat": 145,
-    "suspended": 4,
-    "limit_up": 42,
-    "limit_down": 45,
-    "active_pct": 38.89,
-    "asof": "2026-12-15 14:55:00"
+    "up": 2078,
+    "down": 2982,
+    "flat": 157,
+    "suspended": 6,
+    "limit_up": 29,
+    "limit_down": 21,
+    "active_pct": 39.79,
+    "asof": "2026-12-16 11:30:00"
   },
   "sentiment": {
-    "score": 54.1,
+    "score": 57.1,
     "state": "neutral",
     "label": "中性",
-    "breadth": 0.4003,
-    "limit_ratio": 0.4828,
-    "active_pct": 38.89,
-    "breadth_score": 40.0,
-    "heat_score": 48.3,
+    "breadth": 0.4107,
+    "limit_ratio": 0.58,
+    "active_pct": 39.79,
+    "breadth_score": 41.1,
+    "heat_score": 58.0,
     "divergent": false
   },
   "market_direction": {
-    "direction": "up",
+    "direction": "down",
     "prob": {
-      "up": 0.3545,
-      "flat": 0.2959,
-      "down": 0.3497
+      "up": 0.2324,
+      "flat": 0.2945,
+      "down": 0.473
     },
-    "confidence": 0.3545
+    "confidence": 0.473
   }
 }
