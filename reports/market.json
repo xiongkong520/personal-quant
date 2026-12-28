@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "asof": "2026-12-26T00:44:53+08:00",
-  "trade_date": "2026-12-26",
+  "asof": "2026-12-29T04:15:51+08:00",
+  "trade_date": "2026-12-29",
   "status": "partial",
   "errors": [
     "activity: ValueError"
@@ -10,8 +10,8 @@
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3557.74,
-      "pct_chg": -0.72,
+      "price": 3553.67,
+      "pct_chg": -0.11,
       "direction": "down",
       "prob": {
         "up": 0.0229,
@@ -24,8 +24,8 @@
     {
       "code": "sz399001",
       "name": "深证成指",
-      "price": 10310.05,
-      "pct_chg": -1.6,
+      "price": 10274.88,
+      "pct_chg": -0.34,
       "direction": "down",
       "prob": {
         "up": 0.0229,
@@ -38,8 +38,8 @@
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2189.33,
-      "pct_chg": -2.18,
+      "price": 2194.4,
+      "pct_chg": 0.23,
       "direction": "down",
       "prob": {
         "up": 0.0229,
@@ -52,8 +52,8 @@
     {
       "code": "sh000300",
       "name": "沪深300",
-      "price": 3902.84,
-      "pct_chg": -0.68,
+      "price": 3899.96,
+      "pct_chg": -0.07,
       "direction": "down",
       "prob": {
         "up": 0.0229,
